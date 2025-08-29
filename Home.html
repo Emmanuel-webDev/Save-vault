@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Save-Vault</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <h1><i class="fa-brands fa-ethereum"></i>ETH Savings Vault</h1>
+
+      <div class="right">
+        <button id="connectBtn">Connect Wallet</button>
+        <p id="walletAddress">Wallet is Disconnected</p>
+      </div>
+    </header>
+
+    <div class="container">
+
+      <div class="text">
+        <h1>Save your dormant $Eth with our vault and earn interest.</h1>
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sit
+          repellendus incidunt eligendi repellat, mollitia praesentium eos
+          consectetur illo quo hic voluptatem nobis aperiam omnis autem
+          perferendis voluptas voluptates, eaque repudiandae..
+        </p>
+
+        <h3 id="totalVaultBal"></h3>
+      </div>
+
+      <div class="form">
+
+        <h3>Deposit $ETH</h3>
+        <input type="number" id="ethAmount" placeholder="Enter WEI amount" />
+        <hr />
+        <button id="depositBtn">Deposit</button>
+        <p><b>NB:</b> Min deposit is 515000000000000 WEI ($2)</p>
+        <p id="bal"></p>
+        <hr>
+        
+        <h3 class="with">Withdraw $ETH</h3>
+         <p id="vaultBal"></p>
+        <button id="withdrawBtn">Withdraw</button>
+        
+      </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js" type="application/javascript"></script>
+    <script  type="module" src="./script.js"></script>
+
+  </body>
+</html>
+
+
+
